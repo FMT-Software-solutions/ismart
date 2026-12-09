@@ -374,14 +374,11 @@ export const DonationForm = () => {
                       <ol className="list-decimal list-inside space-y-2 text-sm text-muted-foreground">
                         <li>
                           Send payment to MTN MoMo number:{' '}
-                          <span className="font-medium">0592185098</span>
+                          <span className="font-medium">0597610046</span>
                         </li>
                         <li>
                           The recipient name will appear as either{' '}
-                          <span className="font-medium">ESTHER BOATENG</span> or{' '}
-                          <span className="font-medium">
-                            HE REIGNS ESTI-NASH ENT
-                          </span>
+                          <span className="font-medium">Institute of Sexuality, Marriage and Family Life Research and Training LBG</span>
                         </li>
                         <li>
                           Make sure to save your Transaction ID from the MoMo
