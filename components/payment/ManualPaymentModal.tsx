@@ -46,9 +46,9 @@ export function ManualPaymentModal({
   description = 'Follow these steps to complete your payment',
   amount = '0.00',
   paymentInfo = {
-    momoNumber: '0592185098',
-    recipientName: 'ESTHER BOATENG',
-    alternateRecipientName: 'HE REIGNS ESTI-NASH ENT',
+    momoNumber: '0597610046',
+    recipientName: 'Institute of Sexuality, Marriage and Family Life Research and Training LBG',
+    alternateRecipientName: '',
   },
 }: ManualPaymentModalProps) {
   const [currentStep, setCurrentStep] = useState<Step>('payment');
